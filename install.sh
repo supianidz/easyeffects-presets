@@ -6,9 +6,11 @@ REPO_RAW_BASE="https://raw.githubusercontent.com/supianidz/easyeffects-presets/m
 PRESETS=(
   "QKZ AK6 Max - Club & Deep House.json"
   "QKZ AK6 Max - Metal & Rock.json"
+  "QKZ AK6 Max - Slow Rock & Pop Melayu.json"
   "QKZ AK6 Max - Daily All-Rounder.json"
   "Popcorn X8 Pro - Club & Deep House.json"
   "Popcorn X8 Pro - Metal & Rock.json"
+  "Popcorn X8 Pro - Slow Rock & Pop Melayu.json"
 )
 
 if ! command -v curl >/dev/null 2>&1; then
